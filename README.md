@@ -25,7 +25,7 @@ This lab demonstrates configuring Azure Storage with an SMB-based File Share, de
 | Virtual Machine Name    | `myWhizlabsVM1`                         |
 | VM Image                | Windows Server 2022 Datacenter Gen2     |
 | NSG Inbound Rule        | Port 3389 (RDP) with Priority 100       |
-| Authentication          | Username: `localadmin`, Password: `Password12345` |
+| Authentication          | Username: `localadmin`, Password: `<your-password-here>` |
 
 ---
 
